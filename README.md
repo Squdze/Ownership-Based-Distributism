@@ -78,3 +78,5 @@ Sources and detailed assumptions are documented in the main text and the relevan
 ## Archive integrity
 
 The original distribution archives include `INDEX.txt` manifests containing file sizes and SHA-256 hashes. Each manifest applies to its own language-specific archive; it is not a manifest for a merged multilingual repository.
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24932712.svg)](https://doi.org/10.5281/zenodo.24932712)
