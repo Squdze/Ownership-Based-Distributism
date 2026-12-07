@@ -1,0 +1,75 @@
+Ownership-Based Distributism
+Main text: Ownership_Based_Distributism_EN.md
+Current research package: research/distributism_calibration
+The other packages document the history of calculations, not current policy.
+The main text has been translated into English. All other source files are preserved unchanged, including any Russian-language documentation and audits.
+
+Ownership_Based_Distributism_EN.md | 58011 bytes | SHA256 cd8a9b8b42546f03f03e464dce903c24ea7200b404ae28969f6acfbb484132b3
+audits/Вставленный Markdown(1).md | 54523 bytes | SHA256 b8b29f440127f1bf4f0157a9ee84bdab884371bb8bea8fd81e46e626d86a7931
+audits/Вставленный Markdown(2).md | 54965 bytes | SHA256 9b6b98e43edf4dbd4840b18c01a45250ccee25bbbd96ded328111c627bf1fdee
+audits/Вставленный текст(2).txt | 21252 bytes | SHA256 2835ffa4fc71a266360cc10283e9f98f9a09ed97f8ce73ef19a614e05a55273a
+audits/Вставленный текст(20261206-211048).txt | 36071 bytes | SHA256 172dd3216f1373dcd113f60e17a5053fcdf3172e18c3912d4a5711e212665518
+audits/Вставленный текст(8).txt | 41931 bytes | SHA256 b57b5dc210fde90d56b42c7598c19961386b16038f4b44bdfdea5d31a97e91d5
+research/distributism_audit/README.txt | 2679 bytes | SHA256 704f63e3e1b213e1141735efd8faff8018a7c8cc757b29e7f0fb7f4f97ba56b0
+research/distributism_audit/bank_stress.csv | 453 bytes | SHA256 f68700636949c21535a1af4312528f452b460f59bf6b2e7a34287bc9d6f70d0e
+research/distributism_audit/cohort_results.csv | 34988 bytes | SHA256 fce1399ffd579331f2ca709fefe120aeb95d058459c033557f4d9d7cb68dcfd1
+research/distributism_audit/distributism_scenarios.csv | 50515 bytes | SHA256 36ba02ed2a4948e7b2a7af0bd0aec989a5e1124fdfa4f9d8bc825e06aa9c1ad9
+research/distributism_audit/extended_model.py | 9488 bytes | SHA256 bf5df0c10f0f7de71b9184acf1738362f8c4d743c799c15f13b513275d470025
+research/distributism_audit/extended_run.txt | 4197 bytes | SHA256 4263e0c45ab01ef82a7b9d7304c14de5f900f89e07d79665b069b95815d53cae
+research/distributism_audit/hashes.txt | 341 bytes | SHA256 ea46201594e277a2de8c97030ee69ca3bf2a87b6da540f75dcc932f312538da9
+research/distributism_audit/historical_test.csv | 1685 bytes | SHA256 f051d11229ccb747d3214c3823747fc384773f0c1766819ce8d00c09a04a4ffe
+research/distributism_audit/macro_sensitivity.csv | 21166 bytes | SHA256 e3faee66babf4331b3155f52fe7c5cefb7038349d3ac6fd846ae498b22c74b7e
+research/distributism_audit/original.py | 5791 bytes | SHA256 359024fa6355e70d25b3dc29a901207b77682acc2c09cc230fd24aab81d2ab36
+research/distributism_audit/original_run.txt | 1904 bytes | SHA256 a976bec401b0fab160e88bc2bd5771197fb3391c554a5f46a3a2a955908628c5
+research/distributism_calibration/README.txt | 7709 bytes | SHA256 983c0ec8bc7012fe5509d4cad8bf7f4d5da1bc587bd4e6381ae176de6d1bb109
+research/distributism_calibration/checksums.txt | 167 bytes | SHA256 cacab3670c051f649821269266aca1be15e410e68900bd7959dcb69f1c655609
+research/distributism_calibration/empirical.py | 4229 bytes | SHA256 089c23c24a71db41ba6274a2607505276fdd40b6007d971c2e7a84ede6d5d704
+research/distributism_calibration/estate_sensitivity.csv | 3782 bytes | SHA256 725d86d104fe8a0a4c1da2d6c3d5cbf8ed93b83b538febbaf3252c7a25255d17
+research/distributism_calibration/fiscal_overlay.csv | 1719 bytes | SHA256 c66c8c190fe24d77cfd90c3a841ebd10f49783d475892ba7f2559b1f996b848c
+research/distributism_calibration/historical_fiscal.csv | 303 bytes | SHA256 0566b83470529ded22c54be693ac5983537ae1069f3dac7387b4b1b1c874f1c3
+research/distributism_calibration/ownership.py | 1362 bytes | SHA256 55922ba415111fd0b76f51896bf297c65ec63776687a6c320189913437f4ad97
+research/distributism_calibration/ownership_example.csv | 159 bytes | SHA256 943a235436566882ad6cd7a293d115072cc97efb57cec9016ffd8e162fee3d51
+research/distributism_calibration/patch_model.py | 3944 bytes | SHA256 74992b7c868ded1deada2e5890fae88c31ac1db68d048fe61f537daaedbd977e
+research/distributism_calibration/policy_log.txt | 629 bytes | SHA256 7d2262b2c0a3a53cbd34150dcd24f694aedec0527db64e22a3a5cb58c74b6b4b
+research/distributism_calibration/policy_log_repeat.txt | 629 bytes | SHA256 7d2262b2c0a3a53cbd34150dcd24f694aedec0527db64e22a3a5cb58c74b6b4b
+research/distributism_calibration/policy_model.py | 37262 bytes | SHA256 66418243bd67686e7677823fb833a40ac1a62a3f0bb3ed969fb56897e3163f94
+research/distributism_calibration/policy_runs.csv | 35413 bytes | SHA256 ff13161f8af31a867fa21f761d0ba2b27a4643c6677305ee5d2f3459610cc8e9
+research/distributism_calibration/policy_summary.csv | 14900 bytes | SHA256 143180861f3a49c85ac1117c98e96cde9cb07509165b4f566895abe780fcd486
+research/distributism_calibration/reproducibility.txt | 43 bytes | SHA256 4548193e26a82c2979f6fe7d7e17025fa299f85396d3af77b5cc38ce0e445401
+research/distributism_calibration/requirements.txt | 6 bytes | SHA256 e09f656c130b9c08b2c5ab7187c891295e449ed77febea2a6ceee9cc98ccb0fc
+research/distributism_calibration/run_policy.py | 2529 bytes | SHA256 b2b5ff432483829c3cef5898a0b382721691d11a9cbb48aee064dace6de03b9f
+research/distributism_calibration/test_calibration.py | 1971 bytes | SHA256 c7df5b33d6eaa12f2844e56b6f7ca35dd391311a2bd25c75cd7985046dce124f
+research/distributism_calibration/test_policy.py | 5178 bytes | SHA256 404b0c0200a6198188fd254dfc16fd131b60a9c956f661756858febad0d04671
+research/distributism_calibration/tests.txt | 2001 bytes | SHA256 e744123382d539cf675ebaa03075635f30483e4c57173ff76262620e019e5a47
+research/distributism_calibration/wealth_groups.csv | 880 bytes | SHA256 af7d2562e7e45c26cf9c28ce0dc1294570eb1333674a9496b64e16fcd730e986
+research/distributism_calibration/wealth_tail.csv | 436 bytes | SHA256 0d45a320cc530e395119fd351ab2f6b96d5457c0408e8a86d91091aff6ea610f
+research/distributism_integrated/README.txt | 8224 bytes | SHA256 610546063f0eb18c9da70f5d0a21a133c93d9ee633304ddd0d0808090f1e9998
+research/distributism_integrated/checksum.txt | 78 bytes | SHA256 7a23f1882e2d8ce44a36ad27e868aa447513e6d386959b9aa9eba024952961e0
+research/distributism_integrated/integrated.py | 21697 bytes | SHA256 c72f5cec891a5968b297de3e1254530c63216db9efe527fe3f736fcb8dfd933f
+research/distributism_integrated/parameters.json | 4455 bytes | SHA256 14cd2bef8c65c6f5bd7a528f6d0d954686f3d61b8db11d180b9df9674a78114f
+research/distributism_integrated/reproducibility.txt | 28 bytes | SHA256 5f2353e777d0e049c288a07afb5d9e8491ece2a9e1cc6f2573c8d15f0b2b91e0
+research/distributism_integrated/requirements.txt | 13 bytes | SHA256 7bd6b8946940b79948c548c8048e545684b91c8edc9444d8dfc0c8f76a97c0a7
+research/distributism_integrated/results.csv | 186222 bytes | SHA256 9107667a07bed903ed619bc83b1d8d6c3dfc9bd2515afc9a8fb9003337c5e9a2
+research/distributism_integrated/seed_sensitivity.csv | 2593 bytes | SHA256 a0fe71a5a406dfff69895d45455dd859e9bc93e709b7140674d0841770b8249f
+research/distributism_integrated/sensitivity.py | 1053 bytes | SHA256 dc00f0529d9c0d0cb19620cfd507eedc620c4b8e355688791bbaf5600ded30e2
+research/distributism_integrated/test_integrated.py | 2447 bytes | SHA256 90e87421c76916124b80f3125b250fd4ee2f6371c220f0f029f2f7cd864d22c6
+research/distributism_integrated/tests.txt | 775 bytes | SHA256 6e3e7c9359cb8af039b0ee74945c25b1e651185fea7df06dc90df85ce73de0e6
+research/distributism_market/README.txt | 10104 bytes | SHA256 8e9c3e221f65448c17466f665a4eda91ed082eb0cd62150206a1fd95ab3f357e
+research/distributism_market/build.py | 17372 bytes | SHA256 78860860d839b24d318ca77f772d064d48cbe431f8c487b7e8d919271dddb328
+research/distributism_market/checksum.txt | 78 bytes | SHA256 cf61bf9ab25d4621dd6280dc9cfed12be109f06b6dd74c0a9801373be92ae8bb
+research/distributism_market/diagnose.py | 1340 bytes | SHA256 c2125044923c348ee844c7808d2fc6431bbd9e3b627bfbe9afcdee95d232289c
+research/distributism_market/finish_patch.py | 4301 bytes | SHA256 64c7680d7bfa93cc459a4f1656ba9b2c49c9405c285f21a78977dff36fdf0179
+research/distributism_market/legacy.py | 21697 bytes | SHA256 c72f5cec891a5968b297de3e1254530c63216db9efe527fe3f736fcb8dfd933f
+research/distributism_market/legacy_decomposition_control.csv | 307 bytes | SHA256 c02de9fe0bf251a07b5fc89ca70833b03180a813155d4e4f48e2395bd026f4f4
+research/distributism_market/legacy_decomposition_reform.csv | 308 bytes | SHA256 5cfa29dac6538dc3416aca4d5def77235e42a0f4ec6e857a9f2486a9de6af054
+research/distributism_market/market_model.py | 35828 bytes | SHA256 86769ac9521272213e0c7c845ebb6c464e5fc95f0ff002b4fc9f03d4f289e740
+research/distributism_market/parameters.json | 12649 bytes | SHA256 83e531768aaa08676515d91a64494cd7132c43a21cd144aef8089f4560b6fbaf
+research/distributism_market/patch.py | 6769 bytes | SHA256 ea7e7d3a1c700236d0023ea39350bacdd1d289c57533e39e8f50811e981c9f5b
+research/distributism_market/reproducibility.txt | 24 bytes | SHA256 833453ba1aa07332e075d9be71012d3111d63fd71c1de73023ea159af4f91634
+research/distributism_market/requirements.txt | 6 bytes | SHA256 e09f656c130b9c08b2c5ab7187c891295e449ed77febea2a6ceee9cc98ccb0fc
+research/distributism_market/results.csv | 445969 bytes | SHA256 c1fc3a1f23926e3260fcabd21f9dd8bc7c2665e8d50e56eccd91358c9c52cb08
+research/distributism_market/runlog.txt | 2508 bytes | SHA256 05ba5f9c51613165f502dc452949783e3149d8e38ce94f769f6fc57e164447f3
+research/distributism_market/test_market.py | 5178 bytes | SHA256 d1482ec06a4d5978f67a47c2aa4f1a33a0920e3b9ddd9efef82efe1b369f35f9
+research/distributism_market/tests.txt | 1363 bytes | SHA256 f1dcad6cab02b03ae01463b115b2e8c5457576f638d2e166b390d275dcbf8c41
+research/distributism_model.py | 5791 bytes | SHA256 359024fa6355e70d25b3dc29a901207b77682acc2c09cc230fd24aab81d2ab36
+research/distributism_scenarios.csv | 50515 bytes | SHA256 36ba02ed2a4948e7b2a7af0bd0aec989a5e1124fdfa4f9d8bc825e06aa9c1ad9
