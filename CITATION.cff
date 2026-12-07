@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite the archived preprint when using this research. For code, also specify the Git commit or release used."
+title: "Ownership-Based Distributism"
+type: software
+authors:
+  - family-names: Necheukhin
+    given-names: Anton
+version: "1.0.0"
+date-released: 2026-12-07
+repository-code: "https://github.com/Squdze/Ownership-Based-Distributism"
+preferred-citation:
+  type: generic
+  title: "Ownership-Based Distributism"
+  authors:
+    - family-names: Necheukhin
+      given-names: Anton
+  year: 2026
+  version: "v1"
+  doi: "10.5281/zenodo.24932712"
+  publisher:
+    name: Zenodo
