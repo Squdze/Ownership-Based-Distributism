@@ -160,11 +160,13 @@ Belgium is used as a research example, not as the doctrine's sole territory of a
 
 Three synthetic distributions consistent with the aggregates yield top 1% shares of 8.60%, 13.52% and 23.40%. With an illustrative tax of 20% above 5 million per heir, two heirs and an annual transfer probability of 1%, calculated receipts range from zero to 33.39 and 617.04 million euros. This is not a national forecast. The appendix preserves 72 combinations. The synthetic sample is not integrated into the main economy because joint microdata on age, assets, debts and income are unavailable.
 
-According to the archived Eurostat data for 2025, GDP is 640.853 billion euros, the deficit is 33.423 billion and debt is 692.832 billion (108.1% of GDP). The EC forecast for 2026–2028 is 111.2%, 113.4% and 115.8% debt-to-GDP. SFA for 2023–2025: +12.016, −0.430 and +15.382 billion. According to the archived OECD statistics, inheritance and gift taxes raised 3.793 billion euros in 2024. These are existing receipts, not additional reform revenues. The experimental 379.3 million per year equals 10% of this amount and is not backed by actual appropriations. At an illustrative rate of 3%, the unfunded programme generates around 1.172 billion in additional debt over three years; indirect effects of ±25% of cost amount to approximately ±293.1 million. Sources and exact tables are included in the archive; the statistical snapshots were not reverified here.
+According to the archived Eurostat data for 2025, GDP is 640.853 billion euros, the deficit is 33.423 billion and debt is 692.832 billion (108.1% of GDP). The EC forecast for 2026–2028 is 111.2%, 113.4% and 115.8% debt-to-GDP. SFA for 2023–2025: +12.016, −0.430 and +15.382 billion. According to the archived OECD statistics, inheritance and gift taxes raised 3.793 billion euros in 2024. These are existing receipts, not additional reform revenues. The experimental 379.3 million per year equals 10% of this amount and is not backed by actual appropriations. At an illustrative rate of 3%, the unfunded programme generates around 1.172 billion in additional debt over three years; indirect effects of ±25% of cost amount to approximately ±293.1 million. Sources and exact tables are included in the archive. These figures belong to the historical research dataset; their currency, comparability and suitability for the replacement model require separate verification.
 
-## 30. Simulation results and hypothesis testing
+## 30. Historical simulation results: conclusions suspended
 
-The latest research suite contains 144 runs: nine policy variants, two economic states, eight random sequences, 1,500 adults initially, and a 30-year horizon. Events are keyed to the identifier, year and event type. Comparisons are made against the corresponding control. The results below are medians of paired differences, not forecasts of the actual economy.
+> Status: V9 results are retained solely for replication and diagnosis. The baseline economy has not passed empirical validation; previous policy comparisons are not reliable evidence of the effectiveness of the mechanisms.
+
+The historical V9 suite contains 144 runs: nine policy variants, two economic states, eight random sequences, 1,500 adults initially, and a 30-year horizon. The table reports medians of paired differences between reform and the corresponding control: the change in median adult net financial wealth (euros at constant prices) and the change in the share of adults with six-month autonomy (percentage points). These are algorithmic results, not national estimates.
 
 | Mechanism | Wealth: normal conditions, euros | Crisis, euros | Autonomy: normal conditions, pp | Crisis, pp |
 |---|---:|---:|---:|---:|
@@ -174,9 +176,20 @@ The latest research suite contains 144 runs: nine policy variants, two economic 
 | Public fund | 0 | 0 | 0 | 0 |
 | All mechanisms | 928 | 341 | 2.20 | 0.89 |
 
-In the combined normal scenario, median cumulative payments over 30 years are: initial capital 5,530 euros, reserve 3,318, fund 2,212, employer contributions 4.52 million. In the crisis scenario, median public payments are zero and employer contributions amount to 4.45 million. Public instruments therefore did not receive a full test. Employee participation increased wealth in 8 out of 8 normal runs and 6 out of 8 crisis runs; autonomy in 8 out of 8 and 7 out of 8 respectively. This is robustness within the algorithm, not causal evidence.
+Medians of cumulative real flows over 30 years across the entire synthetic economy, calculated separately over eight combined-scenario runs for each economic state:
 
-Earlier experiments showed an advantage of liquid reserves over shares in certain crises, an unstable employment effect, a 28-year halt in lending in the old model and its mitigation following the introduction of refinancing and solvency checks. These results are preserved in historical archives but are not a current national forecast. In the latest suite, 24 automated tests passed according to the saved log; the repeat run matched the checksums. Independent auditing is absent.
+| Flow (euros at constant prices; entire economy) | Normal conditions | Crisis |
+|---|---:|---:|
+| Initial capital | 5,530 | 0 |
+| Reserve support | 3,318 | 0 |
+| Public fund contributions | 2,212 | 0 |
+| Employer contributions | 4,522,868 | 4,445,229 |
+
+These are neither per-person payments, annual amounts nor asset balances. Employer contributions are not equivalent to actual share purchases. Medians of individual flows need not sum to the median of their total.
+
+The internal VQA audit found that approximately 76–96% of planned government purchases were cancelled across the 144 historical runs. Public ownership instruments did not receive a meaningful test under either normal or crisis conditions. Zero effects do not establish their ineffectiveness, and the combined scenario does not establish the superiority of employee participation. Overlapping random sequences for distinct events were also identified. Previous conclusions about comparative effectiveness are suspended.
+
+According to the saved log, 24 automated tests passed; repeatability and internal accounting checks do not establish economic plausibility. Independent professional review has not been conducted. See the [research status](README.md) and [historical archive](archive/README.md).
 
 ## 31. Transition, experiments and comparison of alternatives
 
