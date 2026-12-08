@@ -3,6 +3,7 @@
 All dates use ISO 8601. Version numbers describe releases, not scientific validity.
 
 ## [Unreleased]
+- Stage 0 research freeze: suspend interpretation of prior policy comparisons, document baseline defects, and relocate historical computational packages and internal audits to archive/ without changing their contents. The v1.0.0 release and Zenodo v1 remain unchanged.
 - Experimental EFES analysis and worker-contribution sensitivity work remain separate until reviewed and explicitly incorporated.
 
 ## [1.0.0] — 2026-12-07
