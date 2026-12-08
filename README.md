@@ -1,3 +1,16 @@
+## Project temporarily suspended
+
+Reason: identified methodological shortcomings, economic modelling errors, and insufficient empirical validation.
+
+Previous quantitative conclusions require reassessment. The research framework is undergoing a staged redevelopment.
+
+
+
+
+
+
+
+
 # Ownership-Based Distributism
 
 Economic doctrine and experimental research programme.
