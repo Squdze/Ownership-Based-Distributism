@@ -6,6 +6,9 @@ Previous quantitative conclusions require reassessment. The research framework i
 
 
 
+
+
+
 # Ownership-Based Distributism
 
 Economic doctrine and experimental research programme.
