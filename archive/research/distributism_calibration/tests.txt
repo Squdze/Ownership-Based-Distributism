@@ -1,0 +1,29 @@
+test_arrears_counted (test_policy.MarketTests.test_arrears_counted) ... ok
+test_balance (test_policy.MarketTests.test_balance) ... ok
+test_demography (test_policy.MarketTests.test_demography) ... ok
+test_domestic_order_match (test_policy.MarketTests.test_domestic_order_match) ... ok
+test_estate_budget (test_policy.MarketTests.test_estate_budget) ... ok
+test_individual_limit (test_policy.MarketTests.test_individual_limit) ... ok
+test_insolvency_blocks_refinance (test_policy.MarketTests.test_insolvency_blocks_refinance) ... ok
+test_invalid_inputs (test_policy.MarketTests.test_invalid_inputs) ... ok
+test_market_concentration (test_policy.MarketTests.test_market_concentration) ... ok
+test_market_issues (test_policy.MarketTests.test_market_issues) ... ok
+test_no_annual_wealth_levy (test_policy.MarketTests.test_no_annual_wealth_levy) ... ok
+test_no_issuance (test_policy.MarketTests.test_no_issuance) ... ok
+test_primary_when_no_sellers (test_policy.MarketTests.test_primary_when_no_sellers) ... ok
+test_recapitalization (test_policy.MarketTests.test_recapitalization) ... ok
+test_refinance_ledger (test_policy.MarketTests.test_refinance_ledger) ... ok
+test_reproducibility (test_policy.MarketTests.test_reproducibility) ... ok
+test_underwriting_limit (test_policy.MarketTests.test_underwriting_limit) ... ok
+test_agent_draw_invariance (test_calibration.CalibrationTests.test_agent_draw_invariance) ... ok
+test_demography_common (test_calibration.CalibrationTests.test_demography_common) ... ok
+test_fiscal (test_calibration.CalibrationTests.test_fiscal) ... ok
+test_ownership (test_calibration.CalibrationTests.test_ownership) ... ok
+test_ownership_cycle (test_calibration.CalibrationTests.test_ownership_cycle) ... ok
+test_policy_switches (test_calibration.CalibrationTests.test_policy_switches) ... ok
+test_population_moments (test_calibration.CalibrationTests.test_population_moments) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.449s
+
+OK
