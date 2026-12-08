@@ -160,11 +160,13 @@ België wordt gebruikt als onderzoeksvoorbeeld, niet als het enige toepassingsge
 
 Drie synthetische verdelingen die overeenstemmen met de aggregaten geven aandelen van de bovenste 1% van 8,60%, 13,52% en 23,40%. Bij een hypothetische belasting van 20% boven 5 miljoen per erfgenaam, twee erfgenamen en een jaarlijkse overdrachtskans van 1% variëren de berekende ontvangsten van nul tot 33,39 en 617,04 miljoen euro. Dit is geen nationale prognose. In de bijlage zijn 72 combinaties bewaard. De synthetische steekproef is niet geïntegreerd in de hoofdeconomie wegens het ontbreken van gezamenlijke microgegevens over leeftijd, activa, schulden en inkomsten.
 
-Volgens de opgeslagen Eurostat-gegevens over 2025 bedraagt het bbp 640,853 miljard euro, het tekort 33,423 miljard en de schuld 692,832 miljard (108,1% van het bbp). De prognose van de Europese Commissie voor 2026–2028 is een schuld-bbp-verhouding van 111,2%, 113,4% en 115,8%. SFA over 2023–2025: +12,016, −0,430 en +15,382 miljard. Volgens de opgeslagen OESO-statistieken brachten erf- en schenkbelastingen in 2024 3,793 miljard euro op. Dit zijn bestaande ontvangsten, geen extra inkomsten uit de hervorming. De experimentele 379,3 miljoen per jaar komt overeen met 10% van dat bedrag en is niet gedekt door werkelijke begrotingskredieten. Bij een hypothetische rente van 3% veroorzaakt het ongedekte programma ongeveer 1,172 miljard extra schuld in drie jaar; indirecte effecten van ±25% van de kosten bedragen ongeveer ±293,1 miljoen. De bronnen en exacte tabellen zijn opgenomen in het archief; de statistische momentopnamen zijn hier niet opnieuw gecontroleerd.
+Volgens de opgeslagen Eurostat-gegevens over 2025 bedraagt het bbp 640,853 miljard euro, het tekort 33,423 miljard en de schuld 692,832 miljard (108,1% van het bbp). De prognose van de Europese Commissie voor 2026–2028 is een schuld-bbp-verhouding van 111,2%, 113,4% en 115,8%. SFA over 2023–2025: +12,016, −0,430 en +15,382 miljard. Volgens de opgeslagen OESO-statistieken brachten erf- en schenkbelastingen in 2024 3,793 miljard euro op. Dit zijn bestaande ontvangsten, geen extra inkomsten uit de hervorming. De experimentele 379,3 miljoen per jaar komt overeen met 10% van dat bedrag en is niet gedekt door werkelijke begrotingskredieten. Bij een hypothetische rente van 3% veroorzaakt het ongedekte programma ongeveer 1,172 miljard extra schuld in drie jaar; indirecte effecten van ±25% van de kosten bedragen ongeveer ±293,1 miljoen. De bronnen en exacte tabellen zijn opgenomen in het archief. Deze cijfers behoren tot de historische onderzoeksgegevens; hun actualiteit, vergelijkbaarheid en geschiktheid voor het nieuwe model vereisen afzonderlijke verificatie.
 
-## 30. Simulatieresultaten en toetsing van hypothesen
+## 30. Historische simulatieresultaten: conclusies opgeschort
 
-Het meest recente onderzoekspakket bevat 144 simulatieruns: negen beleidsvarianten, twee economische toestanden, acht willekeurige reeksen, aanvankelijk 1.500 volwassenen, gedurende 30 jaar. Gebeurtenissen zijn gekoppeld aan de identificatiecode, het jaar en het gebeurtenistype. De vergelijking vindt plaats met de overeenkomstige controlesituatie. De onderstaande resultaten zijn medianen van gepaarde verschillen, geen prognose van de werkelijke economie.
+> Status: de resultaten van V9 worden uitsluitend bewaard voor reproductie en diagnose. De controle-economie is niet empirisch gevalideerd; eerdere beleidsvergelijkingen vormen geen betrouwbaar bewijs van de doeltreffendheid van de mechanismen.
+
+Het historische V9-pakket omvat 144 simulatieruns: negen beleidsvarianten, twee economische toestanden, acht willekeurige reeksen, aanvankelijk 1.500 volwassenen en een horizon van 30 jaar. De tabel toont medianen van gepaarde verschillen tussen hervorming en overeenkomstige controle: de verandering in het mediane netto financieel vermogen per volwassene (euro in constante prijzen) en de verandering in het aandeel volwassenen met zes maanden autonomie (procentpunten). Dit zijn algoritmische resultaten, geen nationale ramingen.
 
 | Mechanisme | Vermogen: normale omstandigheden, euro | Crisis, euro | Autonomie: normale omstandigheden, procentpunt | Crisis, procentpunt |
 |---|---:|---:|---:|---:|
@@ -174,9 +176,20 @@ Het meest recente onderzoekspakket bevat 144 simulatieruns: negen beleidsvariant
 | Publiek fonds | 0 | 0 | 0 | 0 |
 | Alle mechanismen | 928 | 341 | 2,20 | 0,89 |
 
-In het gecombineerde normale scenario bedragen de mediane gecumuleerde uitkeringen over 30 jaar: startkapitaal 5.530 euro, reserve 3.318, fonds 2.212, werkgeversbijdragen 4,52 miljoen. In het crisisscenario zijn de mediane publieke uitkeringen nul en de werkgeversbijdragen 4,45 miljoen. De publieke instrumenten zijn dus niet volledig getoetst. Werknemersparticipatie verhoogde het vermogen in 8 van de 8 normale runs en 6 van de 8 crisisruns; de autonomie in respectievelijk 8 van de 8 en 7 van de 8. Dit is robuustheid binnen het algoritme, geen causaal bewijs.
+Medianen van de gecumuleerde reële stromen over 30 jaar voor de gehele synthetische economie, afzonderlijk berekend over acht runs van het gecombineerde scenario per economische toestand:
 
-Eerdere experimenten toonden een voordeel van liquide reserves ten opzichte van aandelen bij bepaalde crises, een instabiel effect op de werkgelegenheid, een kredietstop van 28 jaar in het oude model en de beperking daarvan na invoering van herfinanciering en solvabiliteitscontroles. Deze resultaten zijn bewaard in historische archieven, maar vormen geen actuele nationale prognose. In het meest recente pakket slaagden volgens het opgeslagen logboek 24 geautomatiseerde tests; de herhaalde uitvoering kwam overeen qua controlesommen. Een onafhankelijke audit ontbreekt.
+| Stroom (euro in constante prijzen; gehele economie) | Normale omstandigheden | Crisis |
+|---|---:|---:|
+| Startkapitaal | 5.530 | 0 |
+| Reservesteun | 3.318 | 0 |
+| Bijdragen aan het publieke fonds | 2.212 | 0 |
+| Werkgeversbijdragen | 4.522.868 | 4.445.229 |
+
+Dit zijn geen uitkeringen per persoon, jaarbedragen of vermogensstanden. Werkgeversbijdragen zijn niet gelijk aan daadwerkelijke aandelenaankopen. De medianen van afzonderlijke stromen hoeven niet op te tellen tot de mediaan van hun totaal.
+
+De interne VQA-audit stelde vast dat ongeveer 76–96% van de geplande overheidsaankopen in de 144 historische runs werd geannuleerd. De publieke vermogensinstrumenten zijn noch onder normale omstandigheden, noch tijdens crises inhoudelijk getoetst. Nuleffecten bewijzen hun ondoeltreffendheid niet; het gecombineerde scenario bewijst evenmin de superioriteit van werknemersparticipatie. Ook werd overlap tussen willekeurige reeksen voor verschillende gebeurtenissen vastgesteld. Eerdere conclusies over vergelijkende doeltreffendheid zijn opgeschort.
+
+Volgens het opgeslagen logboek slaagden 24 geautomatiseerde tests; reproduceerbaarheid en interne boekhoudkundige controles bewijzen geen economische plausibiliteit. Onafhankelijke professionele toetsing heeft niet plaatsgevonden. Zie de [onderzoeksstatus](README.md) en het [historische archief](archive/README.md).
 
 ## 31. Overgang, experimenten en vergelijking van alternatieven
 
