@@ -1,2 +1,0 @@
-policy_runs.csv: OK
-policy_summary.csv: OK
