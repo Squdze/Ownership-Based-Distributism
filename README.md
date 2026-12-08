@@ -4,13 +4,6 @@ Reason: identified methodological shortcomings, economic modelling errors, and i
 
 Previous quantitative conclusions require reassessment. The research framework is undergoing a staged redevelopment.
 
-
-
-
-
-
-
-
 # Ownership-Based Distributism
 
 Economic doctrine and experimental research programme.
@@ -29,7 +22,7 @@ Internal diagnostic audits identified:
 
 Reproducibility and internal accounting checks do not establish economic plausibility or causal validity. These limitations apply also to subsequent sensitivity experiments using the same baseline. Numerical claims in the published doctrine must be read in this light. These findings are internal checks, not independent professional peer review.
 
-## Published doctrine (historical snapshot)
+## Doctrine (unreleased documentation corrections)
 
 | Language | Document |
 | --- | --- |
@@ -39,7 +32,7 @@ Reproducibility and internal accounting checks do not establish economic plausib
 
 [Original GitHub release v1.0.0](https://github.com/Squdze/Ownership-Based-Distributism/releases/tag/v1.0.0) · [Archived preprint, Zenodo v1](https://doi.org/10.5281/zenodo.24932712)
 
-The published release and preprint are preserved; their files are not retroactively altered. This branch is a documentation and repository-layout change, not a new scientific release.
+The published release and preprint are preserved; their files are not retroactively altered. The working documents above contain unreleased corrections to the description of historical evidence, not new scientific results.
 
 ## Research archive
 
@@ -49,7 +42,7 @@ The published release and preprint are preserved; their files are not retroactiv
 | [archive/research/distributism_calibration/](archive/research/distributism_calibration/) | Last published experimental model, source code, assumptions, tests and numerical results. |
 | [archive/audits/](archive/audits/) | Historical internal reviews; not independent professional peer review. |
 
-See [archive/README.md](archive/README.md) for reproduction guidance. No replacement model is approved at this stage.
+See [archive/README.md](archive/README.md) for reproduction guidance and [RESEARCH_INTEGRITY.md](RESEARCH_INTEGRITY.md) for the verified archive inventory, intentional duplicate groups and source-integrity requirements. Do not execute archived patch_model.py in the repository checkout. No replacement model is approved at this stage.
 
 ## Restart protocol
 
